@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO LIST</title>
+<!-- this link is copied from https://cdnjs.com/libraries/font-awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="indexstyle.css">
+</head>
+<body>
+    <!-- .container>.todo-app -->
+     <div class="container">
+        <div class="todo-app"> 
+            <h1>TO-DO APP</h1>
+
+            <!-- progress bar -->
+             <div class="stat-container">
+                <div class="details">
+                    <h3>Keep it Up!</h3>
+                    <div id="progressbar">
+                        <div id="progress"></div>
+                    </div>
+                </div>
+             </div>
+
+             <!-- .stats-numbers<p#numbers{0 / 0} -->
+              <div class="stats-numbers">
+                <p id="numbers">0 / 0</p>
+              </div>
+
+            <!-- form.input-area -->
+             <form action="" class="input-area">
+                <input type="text" id="task-input" placeholder="Add a new task">
+                <button type="submit" id="add-task-btn"><i class="fa-solid fa-plus"></i>
+                    <!-- this is copy from https://fontawesome.com/icons/classic/solid/plus -->
+                </button>
+             </form>
+                <div class="todos-container">
+                    <ul id="task-list">
+                      
+                    </ul>
+                    <img class="empty-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4mRhy9WfEOm_mGVGb0HP1FCqc2LK6qkgJvg&s" alt="empty"/>
+                </div>
+        </div>
+     </div>
+
+</body>
+<script src="indexscript.js"></script>
+
+<!-- it is copy from this link https://confetti.js.org/ -->
+ <script
+            src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@4.0.5/tsparticles.confetti.bundle.min.js">
+        </script>
+
+</html>
